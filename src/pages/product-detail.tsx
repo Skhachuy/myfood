@@ -36,7 +36,7 @@ const QuantitySelector: React.FC<{
         onClick={handleDecrease}
       >
         <Icon
-          icon="zi-minus"
+          icon="zi-minus-circle"
           size={20}
           className={value <= min ? "text-gray-400" : "text-primary"}
         />
@@ -55,7 +55,7 @@ const QuantitySelector: React.FC<{
         onClick={handleIncrease}
       >
         <Icon
-          icon="zi-plus"
+          icon="zi-plus-circle"
           size={20}
           className={value >= max ? "text-gray-400" : "text-primary"}
         />
